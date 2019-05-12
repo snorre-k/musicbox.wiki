@@ -20,3 +20,13 @@ Status
 * Board simple
 
 [[images/LED_BRD_simple.png]]
+
+***
+
+Board pictures:
+
+[[images/PI_OS_started.JPG]]
+
+[[images/PI_OS_stopped.JPG]]
+
+[[images/PI_no_power.JPG]]
