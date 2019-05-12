@@ -6,3 +6,5 @@ Status
 - green: power connected - OS started
 
 Code used: https://github.com/snorre-k/musicbox/blob/master/scripts/various/GPIO.sh
+
+[[images/LED_SCH.png]]
