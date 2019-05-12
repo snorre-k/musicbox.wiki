@@ -5,7 +5,7 @@ Status
 - red: power connected - OS not started
 - green: power connected - OS started
 
-[Code used](../../blob/master/scripts/various/GPIO.sh)
+[Code used](../../musicbox/blob/master/scripts/various/GPIO.sh)
 
 ***
 
