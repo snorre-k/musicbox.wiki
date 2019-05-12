@@ -1,1 +1,1 @@
-- [Schematics for LED OS Status](LED-OS-status-on-GPIO.md)
+- [Schematics for LED OS Status](LED-OS-status-on-GPIO)
