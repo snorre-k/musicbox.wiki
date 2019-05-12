@@ -7,4 +7,12 @@ Status
 
 Code used: https://github.com/snorre-k/musicbox/blob/master/scripts/various/GPIO.sh
 
+***
+
+* Schematics:
+
 [[images/LED_SCH.png]]
+
+* Board:
+
+[[images/LED_BRD.png]]
