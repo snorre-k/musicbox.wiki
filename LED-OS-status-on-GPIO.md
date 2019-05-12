@@ -13,6 +13,10 @@ Status
 
 [[images/LED_SCH.png]]
 
-* Board:
+* Board with pin headers in one row:
 
 [[images/LED_BRD.png]]
+
+* Board simple
+
+[[images/LED_BRD_simple.png]]
