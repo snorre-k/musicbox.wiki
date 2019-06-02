@@ -23,6 +23,8 @@ Here you can see how I modified an old Pioneer Stereo Receiver. I mounted a Rasp
 
 [[images/RB/Pioneer_back.jpg]]
 
+***
+
 With this configuration and the [MusicBox](../../musicbox) software installed, the old Amplifier should have modern features to play sound. Unfortunately first tests showed, that it is no good idea to put a WiFi dongle into a metal case. The wireless connection was stable only about 1 to 2 meters in front of the access point. What surprised me was the fact that Bluetooth was working fine.
 
 Therefore I desided to use an external WiFi antenna. I used an USB WLAN stick with antenna, extracted the board, mounted the antenna to the amplifier case and soldered the board to the USB pins of the Raspberry.
@@ -31,4 +33,5 @@ Therefore I desided to use an external WiFi antenna. I used an USB WLAN stick wi
 [[images/RB/ext_ant_2.jpg]]
 [[images/RB/ext_ant_3.jpg]]
 
+Now the Box was ready to rock
 
