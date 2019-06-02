@@ -1,6 +1,11 @@
-Here you can see how I modified an old Pioneer Stereo Receiver to conatin a Rasperry Pi and have the MusicBox functionality. The Raspberry Pi is powered by the build in power supply. The original AUX input is used to trensfer the sound.
+Here you can see how I modified an old Pioneer Stereo Receiver. I mounted a Rasperry Pi to have the MusicBox functionality. The Pi is powered by the build in power supply. The original AUX input is used to transfer the sound. Additionally I added a Startup / Shutdown button and the [GPIO status LED](LED-OS-status-on-GPIO).
 
 * Raspberry Pi Model 1 B+ with USB power and Audio out soldered
+  * PP1  ... +5V
+  * PP3  ... GND
+  * PP6  ... Audio GND
+  * PP26 ... Audio R
+  * PP25 ... Audio L
 
 [[images/RB/PI_back.jpg]]
 
