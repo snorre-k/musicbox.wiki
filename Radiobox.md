@@ -15,4 +15,7 @@ Here you can see how I modified an old Pioneer Stereo Receiver. I mounted a Rasp
 [[images/RB/PI_mounted_2.jpg]]
 [[images/RB/PI_mounted_3.jpg]]
 
+* Amplifier back side
+
+[[images/RB/Pioneer_back.jpg]]
 
