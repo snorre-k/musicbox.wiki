@@ -12,3 +12,4 @@ Here you can see how I modified an old Pioneer Stereo Receiver. I mounted a Rasp
 * Raspberry Pi mounted
 
 [[images/RB/PI_mounted_1.jpg]]
+[[images/RB/PI_mounted_2.jpg]]
